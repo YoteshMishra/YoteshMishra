@@ -1,47 +1,107 @@
 <div align="center">
 
-# Hi, I'm Yotesh Mishra 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Yotesh%20Mishra&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=React.js%20Developer%20|%20Frontend%20Developer%20|%20Node.js%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
-### React.js Developer | Frontend Developer | Node.js Developer | Web Developer
+<a href="https://x.com/MishraYotesh">
+  <img src="https://img.shields.io/badge/-@MishraYotesh-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
 
-I build responsive, production-ready web apps end-to-end — from pixel-perfect UI to REST APIs, authentication, and databases.
+<br/>
 
-[![X](https://img.shields.io/badge/-@MishraYotesh-black?style=flat&logo=x)](https://x.com/MishraYotesh)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+production-ready+MERN+apps;Frontend+first+%E2%80%94+pixel-perfect+UI+%2B+clean+state;Just+shipped%3A+Helpdesk+Support+Portal+%E2%9C%85;React+%7C+Redux+Toolkit+%7C+Tailwind+%7C+Node.js" alt="Typing SVG" />
 
 </div>
 
 ---
 
-### 🚀 What I'm building
+### 🎫 Featured: Helpdesk Support Portal — *Completed*
 
-- 🔭 Currently working on a **Helpdesk Portal** — a full-stack support ticketing system with requester & technician interfaces, role-based routing, and real-time API integrations (React + Node.js + Express)
-- 🌍 Shipped **Traverix** — a live full-stack tour & travel booking platform with JWT auth, OTP-based password recovery, and user-specific bookings ([MERN stack](#))
-- 🛒 Built **MarketNest** — a responsive e-commerce app with product browsing, category navigation, and search (React + Redux Toolkit)
-- ⚖️ Built **Case-Tracker-App** — a legal case management system with Google Calendar integration and court location mapping
-- 📈 Built **Market-Seasonality-Explorer** — a data visualization app for historical volatility and liquidity across financial instruments
-- 🎨 Built **CodePlayground2** — a Scratch-inspired visual programming tool for building animations with drag-and-drop blocks
+> A full-stack IT support ticketing system with **dual interfaces** for requesters and technicians — role-based routing, live ticket workflows, and real-time toast notifications.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🙋 Requester Portal**
+- Submit & track support tickets
+- Real-time status updates
+- Responsive across all breakpoints
+- Clean ticket history dashboard
+
+</td>
+<td width="50%" valign="top">
+
+**🛠️ Technician Console**
+- Role-based access & routing
+- Ticket assignment & resolution flow
+- Support-specific API integrations
+- Toast-driven action feedback
+
+</td>
+</tr>
+</table>
+
+**Stack:** React · Vite · Tailwind CSS · Redux Toolkit · Node.js · Express · MongoDB Atlas · JWT
+
+**Engineering highlights:**
+- 🧩 Pixel-perfect Figma-to-code implementation of `MainLayout`, `Sidebar`, `AnnouncementBar`, and `RightPanel`
+- 🎨 Solved active-state sidebar icon coloring with a dual-icon swap pattern
+- 📐 Restructured `MainLayout` using CSS Grid to fix right-panel alignment across breakpoints
+- 🔌 Debugged a MongoDB Atlas DNS SRV failure by switching to a direct connection string
+- 🐛 Resolved an export/import naming mismatch in `supportService.js` and a Vite module cache bug
+- 📱 Fully responsive across mobile, tablet, and desktop breakpoints
+
+<div align="center">
+
+`🔗 Live Demo` &nbsp;•&nbsp; `📦 Repo` &nbsp;•&nbsp; `🎥 Walkthrough`
+<sub>*(swap these for your actual links)*</sub>
+
+</div>
+
+---
+
+### 🚀 More Projects
+
+<table>
+<tr>
+<td width="50%">
+
+**🌍 [Traverix](#)**
+Full-stack tour & travel booking platform — JWT auth, OTP password recovery via Brevo SMTP, user-specific bookings. Deployed on Netlify + Render.
+
+</td>
+<td width="50%">
+
+**🛒 [MarketNest](#)**
+Responsive e-commerce app with product browsing, category navigation, and search — built with React + Redux Toolkit.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**⚖️ [Case-Tracker-App](#)**
+Legal case management system with Google Calendar integration, deadline tracking, and court location mapping.
+
+</td>
+<td width="50%">
+
+**📈 [Market-Seasonality-Explorer](#)**
+Data viz app for historical volatility, liquidity, and performance across financial instruments.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Frontend**
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Redux Toolkit](https://img.shields.io/badge/-Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<div align="center">
 
-**Backend & Database**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,js,vite,nodejs,express,mongodb,git,figma&theme=dark" />
 
-**Tools & Deployment**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Render](https://img.shields.io/badge/-Render-46E3B7?style=flat-square&logo=render&logoColor=white)
+</div>
 
 ---
 
@@ -49,18 +109,27 @@ I build responsive, production-ready web apps end-to-end — from pixel-perfect 
 
 <div align="center">
 
-![Yotesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=YoteshMishra&show_icons=true&theme=radical&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YoteshMishra&layout=compact&theme=radical&hide_border=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YoteshMishra&theme=radical&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=YoteshMishra&show_icons=true&theme=radical&hide_border=true&count_private=true" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoteshMishra&layout=compact&theme=radical&hide_border=true" width="35%"/>
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YoteshMishra&theme=radical&hide_border=true" width="49%"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YoteshMishra&theme=react-dark&hide_border=true" width="90%"/>
 
 </div>
 
 ---
 
+<div align="center">
+
 ### 📫 Let's connect
 
-[![X](https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MishraYotesh)
+<a href="https://x.com/MishraYotesh"><img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white"/></a>
 
-<div align="center">
-<i>⭐️ From YoteshMishra</i>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=100&section=footer"/>
+
 </div>
