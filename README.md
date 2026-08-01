@@ -2,6 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=220&section=header&text=Yotesh%20Mishra&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=React.js%20Developer%20|%20Frontend%20Developer%20|%20Node.js%20Developer&descAlignY=55&descSize=18" width="100%"/>
 
+<a href="https://www.linkedin.com/in/yotesh-kumar-754545161/">
+  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 <a href="https://x.com/MishraYotesh">
   <img src="https://img.shields.io/badge/-@MishraYotesh-000000?style=for-the-badge&logo=x&logoColor=white"/>
 </a>
@@ -128,6 +131,7 @@ Data viz app for historical volatility, liquidity, and performance across financ
 
 ### 📫 Let's connect
 
+<a href="https://www.linkedin.com/in/yotesh-kumar-754545161/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://x.com/MishraYotesh"><img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white"/></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=100&section=footer"/>
